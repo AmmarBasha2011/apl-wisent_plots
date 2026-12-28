@@ -1,0 +1,20 @@
+{
+  "name": "wisent_plots",
+  "package": "wisent-visuals",
+  "version": "1.0.0",
+  "title": "مكتبة wisent_plots للغة APL",
+  "description": "مكتبة wisent_plots للغة APL. كلمات عربية للغة APL تلف حزمة wisent_plots.",
+  "entry": "wisent_plots_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wisent-visuals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wisent_plots"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wisent_plots"
+}
