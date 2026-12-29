@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة wisent_plots للغة APL
 
 مكتبة wisent_plots للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wisent_plots`.
